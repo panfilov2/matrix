@@ -11,6 +11,7 @@
     --violett: #754BE9;
     --black: #090714;
     --black-95: #090714E5;
+    scrollbar-gutter: stable;
 }
 
 body {
@@ -89,7 +90,6 @@ body {
 .switch input:checked + .slider::before {
   transform: translateX(13.5px);
 }
-
 
 
 .filter {
@@ -293,11 +293,13 @@ body {
 .matrix__title {
     height: 70px;
     background-color: var(--white);
-    display: flex;
+    display: grid;
+    grid-template-columns: 50px 900px repeat(3, 1fr) repeat(3, 0fr);
     font-family: 'Inter-SemiBold';
     font-size: 14px;
     line-height: 110%;
     padding: 0 20px 0 10px;
+    transition: 0.35s;
 }
 
 .matrix__title .col-1 .matrix__cell {
@@ -316,7 +318,9 @@ body {
     padding: 4px;
     display: flex;
     flex-direction: column;
-    gap: 4px
+    gap: 4px;
+    transition: 0.35s;
+    overflow: hidden;
 }
 
 .matrix__col.col-1 {
@@ -368,8 +372,15 @@ body {
     background-color: var(--red);
 }
 
-
 /* extended */
+
+.extended .matrix__title {
+    grid-template-columns: 50px 400px repeat(3, 1fr) repeat(3, 1fr);
+}
+
+.extended .matrix__line-container {
+    grid-template-rows: 0 1fr;
+}
 
 .extended .matrix__col.col-2 {
     width: 400px
@@ -377,6 +388,24 @@ body {
 
 .extended .matrix__col.col-3 {
     flex: 1
+}
+
+.extended-col {
+    opacity: 0;
+}
+
+.matrix.extended .extended-col {
+    display: flex;
+    opacity: 1;
+    padding: 4px;
+}
+
+.matrix .extended-hidden-col {
+    display: flex;
+}
+
+.matrix.extended .matrix__accordion-content .matrix__nested-accordion-content .matrix__line {
+    display: flex;
 }
 
 /* accordion */
@@ -421,18 +450,31 @@ body {
     justify-content: center;
 }
 
+.base-accordion.active {
+    grid-template-rows: 45px 1fr;
+}
+
+.base-accordion {
+    display: grid;
+    grid-template-rows: 45px 0fr;
+    transition: grid-template-rows 0.35s;
+}
+
 .matrix__accordion-content {
     display: flex;
     flex-direction: column;
     background: transparent;
     gap: 2px;
-    height: 0px;
     overflow: hidden;
     transition: 0.35s;
 }
 
-/* nested accordion */
+.matrix__line-container {
+    display: grid;
+    grid-template-rows: 1fr 0;
+}
 
+/* nested accordion */
 .matrix__nested-accordion-title {
     background-color: var(--gray-light);
     padding: 4px 10px;
@@ -465,7 +507,6 @@ body {
     flex-direction: column;
     background: transparent;
     gap: 2px;
-    height: 0px;
     overflow: hidden;
     transition: 0.35s;
 }

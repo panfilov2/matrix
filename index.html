@@ -103,7 +103,7 @@
         <div class="matrix__switch">
           <p class="matrix__switch-title">Расширенная версия</p>
           <label class="switch">
-            <input type="checkbox" checked />
+            <input type="checkbox" />
             <span class="slider"></span>
           </label>
         </div>
@@ -114,30 +114,45 @@
             № п/п
           </div>
         </div>
-        <div class="matrix__col col-2">
+        <div class="matrix__col">
           <div class="matrix__cell">
             Наименование функции
           </div>
         </div>
-        <div class="matrix__col col-fill">
+        <div class="matrix__col">
           <div class="matrix__cell">
             Ответственный
           </div>
         </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Получатель результата/ заказчик
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
+        <div class="matrix__col">
           <div class="matrix__cell">
             Прочие участники процесса
           </div>
         </div>
+        <div class="matrix__col">
+          <div class="matrix__cell">
+            Входящий документ / информация
+          </div>
+        </div>
+        <div class="matrix__col extended-col">
+          <div class="matrix__cell">
+            Исходящий документ / результат
+          </div>
+        </div>
+        <div class="matrix__col extended-col">
+          <div class="matrix__cell">
+            Получатель результата/ заказчик
+          </div>
+        </div>
+        <div class="matrix__col extended-col">
+          <div class="matrix__cell">
+            ИТ инструмент реализации
+          </div>
+        </div>
       </div>
-      <div class="matrix__body">
-        <div class="matrix__accordion">
-          <div class="matrix__accordion-title">
+      <div class="matrix__body">  
+        <div class="base-accordion matrix__accordion active">
+          <div class="matrix__accordion-title base-accordion__title">
             <span class="matrix__accordion-number">1</span>
             <p class="matrix__accordion-title-text">Формирование каталога существующего имущества в МР Групп</p>
             <span class="matrix__accordion-icon">
@@ -145,37 +160,127 @@
             </span>
           </div>
           <div class="matrix__accordion-content">
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  1.1
+            <div class="matrix__line-container">
+              <div class="matrix__line">
+                <div class="matrix__col col-1">
+                  <div class="matrix__cell number">
+                    1.1
+                  </div>
+                </div>
+                <div class="matrix__col col-2">
+                  <div class="matrix__cell">
+                    Формирование и ведение каталога существующего имущества в МР Групп
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell blue">
+                    Дирекция по закупкам
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
                 </div>
               </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell">
-                  Формирование и ведение каталога существующего имущества в МР Групп
+              <div class="base-accordion matrix__nested-accordion active">
+                <div class="matrix__nested-accordion-title base-accordion__title">
+                  <span class="matrix__nested-accordion-number">1.1</span>
+                  <p class="matrix__nested-accordion-title-text">Подготовка к старту продаж (подготовительные мероприятия
+                    до начала продаж)</p>
+                  <span class="matrix__nested-accordion-icon">
+                    <svg width="7" height="5" viewBox="0 0 7 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M0.0267169 0.72453C0.0531937 0.658084 0.0980407 0.601287 0.155587 0.561321C0.213134 0.521355 0.280795 0.500015 0.350015 0.5L6.64974 0.5C6.719 0.499943 6.78672 0.521238 6.84432 0.561188C6.90193 0.601138 6.94683 0.657947 6.97334 0.724423C6.99986 0.7909 7.00679 0.864054 6.99326 0.934626C6.97973 1.0052 6.94636 1.07001 6.89735 1.12086L3.74749 4.39336C3.71499 4.42717 3.67639 4.45398 3.6339 4.47228C3.59141 4.49058 3.54587 4.5 3.49988 4.5C3.45388 4.5 3.40834 4.49058 3.36585 4.47228C3.32337 4.45398 3.28477 4.42717 3.25226 4.39336L0.102401 1.12087C0.0534708 1.06999 0.0201632 1.00517 0.00669114 0.934625C-0.00678094 0.864077 0.000188503 0.790963 0.0267169 0.72453Z"
+                        fill="white" />
+                    </svg>
+                  </span>
                 </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
+                <div class="matrix__nested-accordion-content">
+                  <div class="matrix__line">
+                    <div class="matrix__col col-1">
+                      <div class="matrix__cell number">
+                        1.1.1
+                      </div>
+                    </div>
+                    <div class="matrix__col col-2">
+                      <div class="matrix__cell">
+                        Подготовка Стратегии продаж для проекта/очереди
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell yellow">
+                        Дирекция по продаже и аренде коммерческой недвижимости (Директор дирекции)
+                      </div>
+                      <div class="matrix__cell red">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell red">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по продукту
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell">
+                        Отчет по целевой аудитории проекта
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell green">
+                        Дирекция по сервисному и операционному обслуживанию
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        -
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="matrix__accordion">
-          <div class="matrix__accordion-title">
+        <div class="base-accordion matrix__accordion active">
+          <div class="matrix__accordion-title base-accordion__title">
             <span class="matrix__accordion-number">2</span>
             <p class="matrix__accordion-title-text">Подготовка к открытию Офиса продаж</p>
             <span class="matrix__accordion-icon">
@@ -183,465 +288,352 @@
             </span>
           </div>
           <div class="matrix__accordion-content">
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  2.1
+            <div class="matrix__line-container">
+              <div class="matrix__line">
+                <div class="matrix__col col-1">
+                  <div class="matrix__cell number">
+                    2.1
+                  </div>
+                </div>
+                <div class="matrix__col col-2">
+                  <div class="matrix__cell">
+                    Формирование и ведение каталога существующего имущества в МР Групп
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell blue">
+                    Дирекция по закупкам
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
                 </div>
               </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Предоставление дирекции по продукту требований по эксплуатационным зонам (хранение уборочного
-                  инвентаря, размещение оборудования и пр.), которые должны быть учтены при проектировании офиса продаж
+              <div class="base-accordion matrix__nested-accordion active">
+                <div class="matrix__nested-accordion-title base-accordion__title">
+                  <span class="matrix__nested-accordion-number">2.1</span>
+                  <p class="matrix__nested-accordion-title-text">Подготовка к старту продаж (подготовительные мероприятия
+                    до начала продаж)</p>
+                  <span class="matrix__nested-accordion-icon">
+                    <svg width="7" height="5" viewBox="0 0 7 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M0.0267169 0.72453C0.0531937 0.658084 0.0980407 0.601287 0.155587 0.561321C0.213134 0.521355 0.280795 0.500015 0.350015 0.5L6.64974 0.5C6.719 0.499943 6.78672 0.521238 6.84432 0.561188C6.90193 0.601138 6.94683 0.657947 6.97334 0.724423C6.99986 0.7909 7.00679 0.864054 6.99326 0.934626C6.97973 1.0052 6.94636 1.07001 6.89735 1.12086L3.74749 4.39336C3.71499 4.42717 3.67639 4.45398 3.6339 4.47228C3.59141 4.49058 3.54587 4.5 3.49988 4.5C3.45388 4.5 3.40834 4.49058 3.36585 4.47228C3.32337 4.45398 3.28477 4.42717 3.25226 4.39336L0.102401 1.12087C0.0534708 1.06999 0.0201632 1.00517 0.00669114 0.934625C-0.00678094 0.864077 0.000188503 0.790963 0.0267169 0.72453Z"
+                        fill="white" />
+                    </svg>
+                  </span>
                 </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  2.2
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Формирование ТЗ и пакета необходимой документации для проведения закупки оснащения и направление
-                  задания на проведение закупки требуемого оснащения.
-                  Привлечение дирекции по сервисному и операционному обслуживанию для рассмотрения возможности
-                  повторного использования позиций каталога существующего имущества и/или с учетом их редизайна
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  2.3
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Организация и проведение закупки оснащения.
-                  Привлечение Дирекции по отделке и благоустройству для дополнительной экспертизы в части оценки
-                  стоимости решения в сравнении с бюджетом
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  2.4
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Заключение договорных документов с победителем закупки, организация доставки и монтажа продукции в
-                  Офис продаж
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  2.5
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Приемка офиса продаж
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="matrix__accordion">
-          <div class="matrix__accordion-title">
-            <span class="matrix__accordion-number">3</span>
-            <p class="matrix__accordion-title-text">Операционная деятельность</p>
-            <span class="matrix__accordion-icon">
-              <img src="assets/icons/accordion-arrow.svg" alt="">
-            </span>
-          </div>
-          <div class="matrix__accordion-content">
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  3.1
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Предоставление дирекции по продукту требований по эксплуатационным зонам (хранение уборочного
-                  инвентаря, размещение оборудования и пр.), которые должны быть учтены при проектировании офиса продаж
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  3.2
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Формирование ТЗ и пакета необходимой документации для проведения закупки оснащения и направление
-                  задания на проведение закупки требуемого оснащения.
-                  Привлечение дирекции по сервисному и операционному обслуживанию для рассмотрения возможности
-                  повторного использования позиций каталога существующего имущества и/или с учетом их редизайна
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  3.3
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Организация и проведение закупки оснащения.
-                  Привлечение Дирекции по отделке и благоустройству для дополнительной экспертизы в части оценки
-                  стоимости решения в сравнении с бюджетом
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  3.4
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Заключение договорных документов с победителем закупки, организация доставки и монтажа продукции в
-                  Офис продаж
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-            <div class="matrix__line">
-              <div class="matrix__col col-1">
-                <div class="matrix__cell number">
-                  3.5
-                </div>
-              </div>
-              <div class="matrix__col col-2">
-                <div class="matrix__cell default">
-                  Приемка офиса продаж
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell green">
-                  Дирекция по сервисному и операционному обслуживанию
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell blue">
-                  Дирекция по закупкам
-                </div>
-              </div>
-              <div class="matrix__col col-fill">
-                <div class="matrix__cell red">
-                  Прочие ключевые участники процессов
-                </div>
-                <div class="matrix__cell yellow">
-                  Дирекция по продукту
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="matrix extended">
-      <div class="matrix__title">
-        <div class="matrix__col col-1">
-          <div class="matrix__cell">
-            № п/п
-          </div>
-        </div>
-        <div class="matrix__col col-2">
-          <div class="matrix__cell">
-            Наименование функции
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Ответственный
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Прочие участники процесса
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Входящий документ / информация
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Исходящий документ / результат
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            Получатель результата/ заказчик
-          </div>
-        </div>
-        <div class="matrix__col col-fill">
-          <div class="matrix__cell">
-            ИТ инструмент реализации
-          </div>
-        </div>
-      </div>
-      <div class="matrix__body">
-        <div class="matrix__accordion">
-          <div class="matrix__accordion-title">
-            <span class="matrix__accordion-number">1</span>
-            <p class="matrix__accordion-title-text">Формирование каталога существующего имущества в МР Групп</p>
-            <span class="matrix__accordion-icon">
-              <img src="assets/icons/accordion-arrow.svg" alt="">
-            </span>
-          </div>
-          <div class="matrix__accordion-content">
-            <div class="matrix__nested-accordion">
-              <div class="matrix__nested-accordion-title">
-                <span class="matrix__nested-accordion-number">1.1</span>
-                <p class="matrix__nested-accordion-title-text">Подготовка к старту продаж (подготовительные мероприятия
-                  до начала продаж)</p>
-                <span class="matrix__nested-accordion-icon">
-                  <svg width="7" height="5" viewBox="0 0 7 5" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M0.0267169 0.72453C0.0531937 0.658084 0.0980407 0.601287 0.155587 0.561321C0.213134 0.521355 0.280795 0.500015 0.350015 0.5L6.64974 0.5C6.719 0.499943 6.78672 0.521238 6.84432 0.561188C6.90193 0.601138 6.94683 0.657947 6.97334 0.724423C6.99986 0.7909 7.00679 0.864054 6.99326 0.934626C6.97973 1.0052 6.94636 1.07001 6.89735 1.12086L3.74749 4.39336C3.71499 4.42717 3.67639 4.45398 3.6339 4.47228C3.59141 4.49058 3.54587 4.5 3.49988 4.5C3.45388 4.5 3.40834 4.49058 3.36585 4.47228C3.32337 4.45398 3.28477 4.42717 3.25226 4.39336L0.102401 1.12087C0.0534708 1.06999 0.0201632 1.00517 0.00669114 0.934625C-0.00678094 0.864077 0.000188503 0.790963 0.0267169 0.72453Z"
-                      fill="white" />
-                  </svg>
-                </span>
-              </div>
-              <div class="matrix__nested-accordion-content">
-                <div class="matrix__line">
-                  <div class="matrix__col col-1">
-                    <div class="matrix__cell number">
-                      1.1.1
+                <div class="matrix__nested-accordion-content">
+                  <div class="matrix__line">
+                    <div class="matrix__col col-1">
+                      <div class="matrix__cell number">
+                        2.1.1
+                      </div>
+                    </div>
+                    <div class="matrix__col col-2">
+                      <div class="matrix__cell">
+                        Подготовка Стратегии продаж для проекта/очереди
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell yellow">
+                        Дирекция по продаже и аренде коммерческой недвижимости (Директор дирекции)
+                      </div>
+                      <div class="matrix__cell red">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell red">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по продукту
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell">
+                        Отчет по целевой аудитории проекта
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell green">
+                        Дирекция по сервисному и операционному обслуживанию
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        -
+                      </div>
                     </div>
                   </div>
-                  <div class="matrix__col col-2">
-                    <div class="matrix__cell">
-                      Подготовка Стратегии продаж для проекта/очереди
+                </div>
+              </div>
+            </div>
+            <div class="matrix__line-container">
+              <div class="matrix__line">
+                <div class="matrix__col col-1">
+                  <div class="matrix__cell number">
+                    2.2
+                  </div>
+                </div>
+                <div class="matrix__col col-2">
+                  <div class="matrix__cell">
+                    Формирование и ведение каталога существующего имущества в МР Групп
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell blue">
+                    Дирекция по закупкам
+                  </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
+                  </div>
+                </div>
+              </div>
+              <div class="base-accordion matrix__nested-accordion active">
+                <div class="matrix__nested-accordion-title base-accordion__title">
+                  <span class="matrix__nested-accordion-number">3.1</span>
+                  <p class="matrix__nested-accordion-title-text">Подготовка к старту продаж (подготовительные мероприятия
+                    до начала продаж)</p>
+                  <span class="matrix__nested-accordion-icon">
+                    <svg width="7" height="5" viewBox="0 0 7 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M0.0267169 0.72453C0.0531937 0.658084 0.0980407 0.601287 0.155587 0.561321C0.213134 0.521355 0.280795 0.500015 0.350015 0.5L6.64974 0.5C6.719 0.499943 6.78672 0.521238 6.84432 0.561188C6.90193 0.601138 6.94683 0.657947 6.97334 0.724423C6.99986 0.7909 7.00679 0.864054 6.99326 0.934626C6.97973 1.0052 6.94636 1.07001 6.89735 1.12086L3.74749 4.39336C3.71499 4.42717 3.67639 4.45398 3.6339 4.47228C3.59141 4.49058 3.54587 4.5 3.49988 4.5C3.45388 4.5 3.40834 4.49058 3.36585 4.47228C3.32337 4.45398 3.28477 4.42717 3.25226 4.39336L0.102401 1.12087C0.0534708 1.06999 0.0201632 1.00517 0.00669114 0.934625C-0.00678094 0.864077 0.000188503 0.790963 0.0267169 0.72453Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="matrix__nested-accordion-content">
+                  <div class="matrix__line">
+                    <div class="matrix__col col-1">
+                      <div class="matrix__cell number">
+                        3.1.1
+                      </div>
+                    </div>
+                    <div class="matrix__col col-2">
+                      <div class="matrix__cell">
+                        Подготовка Стратегии продаж для проекта/очереди
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell yellow">
+                        Дирекция по продаже и аренде коммерческой недвижимости (Директор дирекции)
+                      </div>
+                      <div class="matrix__cell red">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell red">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по продукту
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell">
+                        Отчет по целевой аудитории проекта
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell green">
+                        Дирекция по сервисному и операционному обслуживанию
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        -
+                      </div>
                     </div>
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell red">
-                      Прочие ключевые участники процессов
-                    </div>
+                </div>
+              </div>
+            </div>
+            <div class="matrix__line-container">
+              <div class="matrix__line">
+                <div class="matrix__col col-1">
+                  <div class="matrix__cell number">
+                    2.3
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell yellow">
-                      Дирекция по продаже и аренде коммерческой недвижимости (Директор дирекции)
-                    </div>
-                    <div class="matrix__cell red">
-                      Дирекция по развитию (по запросу/при необходимости)
-                    </div>
-                    <div class="matrix__cell yellow">
-                      Дирекция по аналитике
-                    </div>
-                    <div class="matrix__cell red">
-                      Финансовая дирекция (Финансовый директор проекта)
-                    </div>
-                    <div class="matrix__cell yellow">
-                      Дирекция по продукту
-                    </div>
+                </div>
+                <div class="matrix__col col-2">
+                  <div class="matrix__cell">
+                    Формирование и ведение каталога существующего имущества в МР Групп
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell">
-                      Дирекция по развитию (по запросу/при необходимости)
-                    </div>
-                    <div class="matrix__cell">
-                      Финансовая дирекция (Финансовый директор проекта)
-                    </div>
-                    <div class="matrix__cell">
-                      Прочие ключевые участники процессов
-                    </div>
-                    <div class="matrix__cell">
-                      Отчет по целевой аудитории проекта
-                    </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell">
-                      Прочие ключевые участники процессов
-                    </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell blue">
+                    Дирекция по закупкам
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell red">
-                      Прочие ключевые участники процессов
-                    </div>
-                    <div class="matrix__cell red">
-                      Прочие ключевые участники процессов
-                    </div>
-                    <div class="matrix__cell yellow">
-                      Дирекция по аналитике
-                    </div>
-                    <div class="matrix__cell green">
-                      Дирекция по сервисному и операционному обслуживанию
-                    </div>
+                </div>
+                <div class="matrix__col col-fill">
+                  <div class="matrix__cell green">
+                    Дирекция по сервисному и операционному обслуживанию
                   </div>
-                  <div class="matrix__col col-fill">
-                    <div class="matrix__cell">
-                      -
+                </div>
+              </div>
+              <div class="base-accordion matrix__nested-accordion active">
+                <div class="matrix__nested-accordion-title base-accordion__title">
+                  <span class="matrix__nested-accordion-number">4.1</span>
+                  <p class="matrix__nested-accordion-title-text">Подготовка к старту продаж (подготовительные мероприятия
+                    до начала продаж)</p>
+                  <span class="matrix__nested-accordion-icon">
+                    <svg width="7" height="5" viewBox="0 0 7 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M0.0267169 0.72453C0.0531937 0.658084 0.0980407 0.601287 0.155587 0.561321C0.213134 0.521355 0.280795 0.500015 0.350015 0.5L6.64974 0.5C6.719 0.499943 6.78672 0.521238 6.84432 0.561188C6.90193 0.601138 6.94683 0.657947 6.97334 0.724423C6.99986 0.7909 7.00679 0.864054 6.99326 0.934626C6.97973 1.0052 6.94636 1.07001 6.89735 1.12086L3.74749 4.39336C3.71499 4.42717 3.67639 4.45398 3.6339 4.47228C3.59141 4.49058 3.54587 4.5 3.49988 4.5C3.45388 4.5 3.40834 4.49058 3.36585 4.47228C3.32337 4.45398 3.28477 4.42717 3.25226 4.39336L0.102401 1.12087C0.0534708 1.06999 0.0201632 1.00517 0.00669114 0.934625C-0.00678094 0.864077 0.000188503 0.790963 0.0267169 0.72453Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="matrix__nested-accordion-content">
+                  <div class="matrix__line">
+                    <div class="matrix__col col-1">
+                      <div class="matrix__cell number">
+                        4.1.1
+                      </div>
+                    </div>
+                    <div class="matrix__col col-2">
+                      <div class="matrix__cell">
+                        Подготовка Стратегии продаж для проекта/очереди
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell yellow">
+                        Дирекция по продаже и аренде коммерческой недвижимости (Директор дирекции)
+                      </div>
+                      <div class="matrix__cell red">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell red">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по продукту
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Дирекция по развитию (по запросу/при необходимости)
+                      </div>
+                      <div class="matrix__cell">
+                        Финансовая дирекция (Финансовый директор проекта)
+                      </div>
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell">
+                        Отчет по целевой аудитории проекта
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        Прочие ключевые участники процессов
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell red">
+                        Прочие ключевые участники процессов
+                      </div>
+                      <div class="matrix__cell yellow">
+                        Дирекция по аналитике
+                      </div>
+                      <div class="matrix__cell green">
+                        Дирекция по сервисному и операционному обслуживанию
+                      </div>
+                    </div>
+                    <div class="matrix__col col-fill">
+                      <div class="matrix__cell">
+                        -
+                      </div>
                     </div>
                   </div>
                 </div>
