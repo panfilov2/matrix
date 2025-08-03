@@ -307,11 +307,18 @@ body {
 }
 
 .matrix__line {
-    display: flex;
+    /* display: flex; */
     background-color: var(--white);
     font-family: 'Suisse-Intl-Regular', sans-serif;
     font-size: 14px;
     padding-left: 10px;
+    display: grid;
+    grid-template-columns: 50px 900px repeat(3, 1fr) repeat(3, 0fr);
+    transition: 0.35s;
+}
+
+.extended .matrix__line {
+    grid-template-columns: 50px 400px repeat(3, 1fr) repeat(3, 1fr);
 }
 
 .matrix__col {
@@ -404,9 +411,9 @@ body {
     display: flex;
 }
 
-.matrix.extended .matrix__accordion-content .matrix__nested-accordion-content .matrix__line {
+/* .matrix.extended .matrix__accordion-content .matrix__nested-accordion-content .matrix__line {
     display: flex;
-}
+} */
 
 /* accordion */
 
