@@ -51,7 +51,7 @@ body {
   position: relative;
   display: inline-block;
   width: 31.5px;
-  height: 17.5px;
+  height: 17px;
   flex: none
 }
 
@@ -77,10 +77,10 @@ body {
 .slider::before {
   position: absolute;
   content: "";
-  height: 16px;
-  width: 16px;
+  height: 15px;
+  width: 15px;
   left: 1px;
-  top: 0.75px;
+  top: 1px;
   background-color: var(--white);
   border-radius: 50%;
   transition: transform 0.3s;
@@ -91,7 +91,7 @@ body {
 }
 
 .switch input:checked + .slider::before {
-  transform: translateX(13.5px);
+  transform: translateX(14px);
 }
 
 
@@ -143,6 +143,7 @@ body {
     gap: 2px;
     align-items: center;
     flex: 1;
+    height: 36px;
 }
 
 .filter__btns {
