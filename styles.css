@@ -138,17 +138,17 @@ body {
     fill: var(--violett)
 }
 
+.filter__btns {
+    display: flex;
+    gap: 20px
+}
+
 .filter__items {
     display: flex;
     gap: 2px;
     align-items: center;
     flex: 1;
     height: 36px;
-}
-
-.filter__btns {
-    display: flex;
-    gap: 20px
 }
 
 .filter-tag {
